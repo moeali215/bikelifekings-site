@@ -56,7 +56,6 @@ DNS can take a few minutes to a few hours.
    - `js/`
    - `assets/`
    - `api/`
-   - `play/`
    - `privacy/`
    - `.htaccess`
 
@@ -74,7 +73,6 @@ DNS can take a few minutes to a few hours.
    You should see **BIKELIFE** (not a blank lander).
 2. https://www.bikelifekings.com/api/scores.json → JSON board
 3. https://www.bikelifekings.com/privacy/ → privacy page
-4. https://www.bikelifekings.com/play/ → web demo
 
 ### App Store Connect
 

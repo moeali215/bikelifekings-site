@@ -20,22 +20,25 @@
       property="og:image"
       content="https://www.bikelifekings.com/assets/shot-gameplay.png"
     />
-    <meta name="theme-color" content="#0c0f14" />
+    <meta name="theme-color" content="#05070d" />
     <link rel="icon" type="image/png" href="assets/icon.png" />
     <link rel="apple-touch-icon" href="assets/icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Rubik+Spray+Paint&family=DM+Sans:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/site.css" />
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
+    <div class="neon-wash" aria-hidden="true"></div>
 
     <header class="nav">
-      <a class="nav-brand" href="#top">BIKELIFE</a>
+      <a class="nav-brand" href="#top" aria-label="BIKELIFE home">
+        <img src="assets/logo.png" alt="BIKELIFE" width="160" height="64" />
+      </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#features">Features</a>
         <a href="#how">How to play</a>
@@ -67,22 +70,24 @@
               rel="noopener noreferrer"
               >Download free</a
             >
-            <a class="btn btn-ghost" href="play/">Play in browser</a>
+            <a class="btn btn-ghost" href="#how">See the streets</a>
           </div>
         </div>
-        <div class="hero-visual" aria-hidden="true">
-          <img
-            class="hero-phone"
-            src="assets/shot-gameplay.png"
-            alt=""
-            width="420"
-            height="900"
-          />
+        <div class="hero-visual">
+          <div class="phone-frame">
+            <img
+              class="hero-phone"
+              src="assets/shot-gameplay.png"
+              alt="BIKELIFE gameplay on iPhone"
+              width="420"
+              height="900"
+            />
+          </div>
         </div>
       </section>
 
       <section id="about" class="section about">
-        <div class="section-head">
+        <div class="section-head neon-panel">
           <h2>What it is</h2>
           <p>
             BIKELIFE is a tap-to-balance dirtbike wheelie game. Hold to lift the
@@ -208,8 +213,7 @@
         <div class="section-head">
           <h2>High scores</h2>
           <p>
-            Drop your best run from the app or the browser demo. Top board
-            updates live on this site.
+            Drop your best App Store run. Top board lives on this site.
           </p>
         </div>
 
@@ -264,9 +268,7 @@
             <button class="btn btn-primary" type="submit">Post score</button>
             <p id="scoreStatus" class="form-status" role="status"></p>
             <p class="form-note">
-              Be honest — this is a community board. Play
-              <a href="play/">in the browser</a> to practice, then post your
-              App Store best.
+              Be honest — this is a community board for real App Store runs.
             </p>
           </form>
         </div>
@@ -274,7 +276,13 @@
 
       <section id="download" class="section download">
         <div class="download-card">
-          <img class="download-icon" src="assets/icon.png" alt="BIKELIFE app icon" width="96" height="96" />
+          <img
+            class="download-icon"
+            src="assets/icon.png"
+            alt="BIKELIFE app icon"
+            width="112"
+            height="112"
+          />
           <div>
             <h2>Get BIKELIFE</h2>
             <p>
@@ -289,7 +297,6 @@
                 rel="noopener noreferrer"
                 >Download on the App Store</a
               >
-              <a class="btn btn-ghost" href="play/">Try the web demo</a>
             </div>
           </div>
         </div>
