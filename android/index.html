@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BIKELIFE on Android — Coming Soon</title>
+    <meta
+      name="description"
+      content="BIKELIFE for Android is next. Same wheelie heat — Google Play link coming soon."
+    />
+    <link rel="canonical" href="https://www.bikelifekings.com/android/" />
+    <meta name="theme-color" content="#05070d" />
+    <link rel="icon" type="image/png" href="../assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik+Spray+Paint&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/site.css" />
+    <style>
+      .android-page {
+        max-width: 640px;
+        margin: 0 auto;
+        padding: 4rem 1.25rem 5rem;
+        text-align: center;
+      }
+      .android-page .download-icon {
+        margin: 0 auto 1.5rem;
+      }
+      .android-page h1 {
+        margin: 0 0 0.75rem;
+        font-family: var(--font-display);
+        font-size: clamp(2.4rem, 7vw, 3.6rem);
+        color: var(--heading);
+        text-shadow: 0 0 12px rgba(184, 56, 255, 0.28), 2px 2px 0 rgba(0, 0, 0, 0.45);
+      }
+      .android-page p {
+        color: var(--muted);
+        font-size: 1.05rem;
+        margin: 0 0 1.5rem;
+      }
+      .android-page .hero-actions {
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="neon-wash" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="nav-brand" href="../" aria-label="BIKELIFE home">
+        <img src="../assets/logo.png" alt="BIKELIFE" width="160" height="64" />
+      </a>
+      <a class="nav-cta" href="../#download">Back home</a>
+    </header>
+
+    <main class="android-page">
+      <img
+        class="download-icon"
+        src="../assets/icon.png"
+        alt="BIKELIFE app icon"
+        width="112"
+        height="112"
+      />
+      <p class="coming-soon-tag">Next up</p>
+      <h1>Android build</h1>
+      <p>
+        We’re bringing BIKELIFE to Google Play next — same scrape heat, same
+        city streets. This page will link straight to the store when the build
+        ships.
+      </p>
+      <div class="hero-actions">
+        <!-- Swap href to the Play Store listing when live -->
+        <a
+          class="btn btn-android"
+          id="playStoreLink"
+          href="#soon"
+          aria-disabled="true"
+          >Google Play — coming soon</a
+        >
+        <a
+          class="btn btn-primary"
+          href="https://apps.apple.com/app/id6791851401"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Play on iOS now</a
+        >
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand">BIKELIFE</div>
+      <div class="footer-links">
+        <a href="../">Home</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="mailto:bikelife.game.privacy@gmail.com">Contact</a>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> BIKELIFE. Keep the wheelie.</p>
+    </footer>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
