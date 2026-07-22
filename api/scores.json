@@ -1,0 +1,10 @@
+{
+  "updatedAt": "2026-07-21T00:00:00Z",
+  "entries": [
+    { "name": "MOE", "score": 12500, "bike": "UBEE", "at": "2026-07-18T12:00:00Z" },
+    { "name": "RIDER", "score": 8700, "bike": "TUTTI", "at": "2026-07-17T18:30:00Z" },
+    { "name": "SCRAPE", "score": 6400, "bike": "YOZZIE", "at": "2026-07-16T21:10:00Z" },
+    { "name": "BANSHEE", "score": 5100, "bike": "BANSHEE", "at": "2026-07-15T09:00:00Z" },
+    { "name": "G4", "score": 3200, "bike": "G4", "at": "2026-07-14T16:45:00Z" }
+  ]
+}

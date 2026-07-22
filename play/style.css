@@ -1,0 +1,219 @@
+:root {
+  --ink: #0c0f14;
+  --asphalt: #151a22;
+  --steel: #8b97a8;
+  --foam: #e8eef7;
+  --signal: #ff5a1f;
+  --mint: #3dffb5;
+  --danger: #ff3b5c;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--foam);
+  font-family: "DM Sans", sans-serif;
+}
+
+#app {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(120% 80% at 70% 10%, rgba(255, 90, 31, 0.18), transparent 55%),
+    radial-gradient(90% 70% at 10% 90%, rgba(61, 255, 181, 0.08), transparent 50%),
+    linear-gradient(180deg, #10151d 0%, #0c0f14 55%, #080a0e 100%);
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: pointer;
+}
+
+#hud {
+  position: absolute;
+  inset: 0 0 auto 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: max(16px, env(safe-area-inset-top)) 20px 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.hud-brand {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(1.6rem, 5vw, 2.4rem);
+  letter-spacing: 0.08em;
+  line-height: 1;
+  color: var(--foam);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+  animation: brandIn 0.7s ease-out both;
+}
+
+.hud-stats {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(1.8rem, 6vw, 2.8rem);
+  letter-spacing: 0.04em;
+  color: var(--mint);
+  text-shadow: 0 2px 16px rgba(61, 255, 181, 0.25);
+}
+
+.hud-label {
+  font-size: 0.45em;
+  color: var(--steel);
+  letter-spacing: 0.14em;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    linear-gradient(180deg, rgba(8, 10, 14, 0.72), rgba(8, 10, 14, 0.9)),
+    radial-gradient(80% 60% at 50% 40%, rgba(255, 90, 31, 0.22), transparent 70%);
+  backdrop-filter: blur(6px);
+  z-index: 3;
+  animation: fadeIn 0.35s ease both;
+}
+
+.overlay-inner {
+  width: min(420px, 100%);
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--signal);
+  margin-bottom: 10px;
+}
+
+h1,
+h2 {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  line-height: 0.9;
+}
+
+h1 {
+  font-size: clamp(4.5rem, 18vw, 7.5rem);
+  margin-bottom: 16px;
+  background: linear-gradient(180deg, #fff 20%, #c5d0e0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: titleRise 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+h2 {
+  font-size: clamp(2.8rem, 12vw, 4.2rem);
+  margin-bottom: 12px;
+}
+
+.tagline {
+  color: var(--steel);
+  font-size: 1rem;
+  line-height: 1.45;
+  max-width: 28ch;
+  margin: 0 auto 28px;
+}
+
+.hint {
+  margin-top: 18px;
+  color: rgba(139, 151, 168, 0.85);
+  font-size: 0.85rem;
+}
+
+.final-score {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(2.4rem, 10vw, 3.4rem);
+  color: var(--mint);
+  margin-bottom: 28px;
+  letter-spacing: 0.04em;
+}
+
+button {
+  appearance: none;
+  border: 0;
+  background: var(--signal);
+  color: #140800;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.55rem;
+  letter-spacing: 0.14em;
+  padding: 0.85rem 2.4rem 0.7rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+  box-shadow: 0 10px 30px rgba(255, 90, 31, 0.35);
+}
+
+button:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+.hidden {
+  display: none !important;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes titleRise {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes brandIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 520px) {
+  .tagline {
+    font-size: 0.95rem;
+  }
+}
